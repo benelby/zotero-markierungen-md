@@ -3,9 +3,9 @@
                    "markierungen-md@benel.local":  {
                                                        "updates":  [
                                                                        {
-                                                                           "version":  "1.7.1",
-                                                                           "update_link":  "https://raw.githubusercontent.com/benelby/zotero-markierungen-md/main/markierungen-md-1.7.1.xpi",
-                                                                           "update_hash":  "sha256:e3f31a7f33a052caffadb4bccfdbc0f65df3e2e150513a214a8425fbd92e117d",
+                                                                           "version":  "1.7.2",
+                                                                           "update_link":  "https://raw.githubusercontent.com/benelby/zotero-markierungen-md/main/markierungen-md-1.7.2.xpi",
+                                                                           "update_hash":  "sha256:fae263e0f896b31b5ae9518c2ae5ecc9c26f7840447ff5ed4f09bf212aa537ac",
                                                                            "applications":  {
                                                                                                 "zotero":  {
                                                                                                                "strict_min_version":  "7.0"
