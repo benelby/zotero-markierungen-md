@@ -56,8 +56,10 @@ Beispiel (in Notion als einklappbare Überschriften):
 
 ## Gut zu wissen
 
-- Links funktionieren nur **für dich selbst** – sie zeigen auf *deine* Zotero-Bibliothek.
+- Links funktionieren nur **euch selbst** – sie zeigen auf *eure* Zotero-Bibliothek.
   Teilst du eine Notion-Seite, können andere die Links nicht öffnen (außer bei gemeinsamen Zotero-Gruppen).
-- Am PC muss **Zotero laufen**, damit Links und Suche funktionieren.
+- Am PC muss **Zotero laufen**, damit Links und Suche funktionieren. 
 - Es werden keine Daten irgendwohin geschickt; alles passiert lokal in deinem Zotero.
-- Probleme? → mir Bescheid sagen (am besten mit Screenshot der Fehlermeldung).
+- Probleme? → mir Bescheid sagen (am besten mit Screenshot der Fehlermeldung). Für Word habe ich das ganze noch  nicht so ausgiebig getestet.
+- Wünsche? Gerne melden!
+-  
